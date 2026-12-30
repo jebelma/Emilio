@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request a Quote – Jebelma</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Jebelma</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="mobile-services.html">Mobile Services</a>
+        <a href="quote.html" class="active">Request a Quote</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-right">
+        <div class="lang"><span class="active">EN</span> | <span>FI</span></div>
+        <button class="icon-btn">🛒 <span class="cart-count">0</span></button>
+        <button class="icon-btn">👤</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <h1>Request a Quote</h1>
+    <p>For complex, rare or custom keys – we’ll get back to you with a price</p>
+  </div>
+
+  <section class="section">
+    <div class="section-inner">
+      <div class="form-container">
+        <h2 style="margin-bottom:8px;">Tell us what you need</h2>
+        <p style="color:#666;margin-bottom:24px;font-size:0.95rem;">
+          Can’t find the exact key in our shop? Send us the details and photos if possible. We’ll reply with availability and price.
+        </p>
+
+        <form onsubmit="event.preventDefault(); alert('Thank you! Your quote request has been received. We will reply as soon as possible.');">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone *</label>
+              <input type="tel" required>
+            </div>
+            <div class="form-group">
+              <label>Email *</label>
+              <input type="email" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Car Make, Model & Year *</label>
+            <input type="text" required placeholder="e.g. BMW 320d 2016">
+          </div>
+
+          <div class="form-group">
+            <label>What do you need? *</label>
+            <select required>
+              <option value="">Select</option>
+              <option>Complete key (blade + remote + chip)</option>
+              <option>Remote / fob only</option>
+              <option>Transponder chip only</option>
+              <option>Key shell / case</option>
+              <option>Key blank</option>
+              <option>Other / Not sure</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Description</label>
+            <textarea placeholder="Describe the key, any part numbers, or special requirements..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label>Upload photos (optional)</label>
+            <input type="file" accept="image/*" multiple style="padding:10px 0;">
+            <small style="color:#888;">Photos of the key or the original help us a lot</small>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;">Send Quote Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <a href="index.html" class="logo" style="color:white;display:inline-block;margin-bottom:16px;">Jebelma</a>
+        <p style="font-size:0.9rem;max-width:280px;">Car keys, remotes, transponders and professional mobile locksmith services across Finland.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html">Transponder Keys</a></li>
+          <li><a href="shop.html">Remote Keys</a></li>
+          <li><a href="shop.html">Key Blanks</a></li>
+          <li><a href="shop.html">Batteries</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="mobile-services.html">Mobile Locksmith</a></li>
+          <li><a href="quote.html">Request a Quote</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Jebelma. All rights reserved.</span>
+      <span>EN | FI</span>
+    </div>
+  </footer>
+</body>
+</html>

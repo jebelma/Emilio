@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile Services – Jebelma</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Jebelma</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="mobile-services.html" class="active">Mobile Services</a>
+        <a href="quote.html">Request a Quote</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-right">
+        <div class="lang"><span class="active">EN</span> | <span>FI</span></div>
+        <button class="icon-btn">🛒 <span class="cart-count">0</span></button>
+        <button class="icon-btn">👤</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <h1>Mobile Locksmith Services</h1>
+    <p>We come to you – professional car key & lockout help across Finland</p>
+  </div>
+
+  <section class="section">
+    <div class="section-inner">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;">
+        <div>
+          <h2 style="margin-bottom:20px;">Our Mobile Services</h2>
+          
+          <div style="margin-bottom:28px;">
+            <h3 style="color:var(--red);margin-bottom:8px;">🔑 Add / Program Key</h3>
+            <p style="color:#555;">Need an extra key or a replacement? We can cut and program a new key for most car models at your location.</p>
+          </div>
+
+          <div style="margin-bottom:28px;">
+            <h3 style="color:var(--red);margin-bottom:8px;">🚗 All Keys Lost</h3>
+            <p style="color:#555;">Lost every key to your vehicle? We can create a new key and get you back on the road.</p>
+          </div>
+
+          <div style="margin-bottom:28px;">
+            <h3 style="color:var(--red);margin-bottom:8px;">🚪 Door Opening / Lockout</h3>
+            <p style="color:#555;">Locked out of your car? We open it safely without damage in most cases.</p>
+          </div>
+
+          <div style="margin-bottom:28px;">
+            <h3 style="color:var(--red);margin-bottom:8px;">Other Services</h3>
+            <p style="color:#555;">Ignition problems, key repair, battery replacement on-site, and more. Contact us with your situation.</p>
+          </div>
+        </div>
+
+        <!-- Request Form -->
+        <div class="form-container">
+          <h2 style="margin-bottom:8px;">Request Mobile Service</h2>
+          <p style="color:#666;margin-bottom:24px;font-size:0.95rem;">Fill in the form and we will contact you as soon as possible.</p>
+
+          <form onsubmit="event.preventDefault(); alert('Thank you! Your request has been received. We will contact you shortly.');">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" required placeholder="Your name">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Phone *</label>
+                <input type="tel" required placeholder="+358 ...">
+              </div>
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="you@email.com">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Service Needed *</label>
+              <select required>
+                <option value="">Select service</option>
+                <option>Add / Program Key</option>
+                <option>All Keys Lost</option>
+                <option>Door Opening / Lockout</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Car Make & Model *</label>
+              <input type="text" required placeholder="e.g. Toyota Corolla 2018">
+            </div>
+
+            <div class="form-group">
+              <label>Location / Address *</label>
+              <input type="text" required placeholder="City or full address">
+            </div>
+
+            <div class="form-group">
+              <label>Preferred Date & Time</label>
+              <input type="text" placeholder="e.g. Tomorrow afternoon">
+            </div>
+
+            <div class="form-group">
+              <label>Additional Details</label>
+              <textarea placeholder="Any extra information that helps us..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">Send Request</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <a href="index.html" class="logo" style="color:white;display:inline-block;margin-bottom:16px;">Jebelma</a>
+        <p style="font-size:0.9rem;max-width:280px;">Car keys, remotes, transponders and professional mobile locksmith services across Finland.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html">Transponder Keys</a></li>
+          <li><a href="shop.html">Remote Keys</a></li>
+          <li><a href="shop.html">Key Blanks</a></li>
+          <li><a href="shop.html">Batteries</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="mobile-services.html">Mobile Locksmith</a></li>
+          <li><a href="quote.html">Request a Quote</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Jebelma. All rights reserved.</span>
+      <span>EN | FI</span>
+    </div>
+  </footer>
+</body>
+</html>

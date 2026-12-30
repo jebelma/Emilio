@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Keys by Car Brand – Jebelma</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .brand-search {
+      max-width: 500px;
+      margin: 0 auto 32px;
+    }
+    .brand-search input {
+      width: 100%;
+      padding: 14px 18px;
+      font-size: 1rem;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+    }
+    .brand-columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .brand-column h3 {
+      margin-bottom: 16px;
+      font-size: 1.2rem;
+    }
+    .brand-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .brand-item {
+      padding: 12px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand-item.available {
+      background: #f8f8f8;
+      border: 1px solid #eee;
+    }
+    .brand-item.available:hover {
+      background: #e11d2e;
+      color: white;
+    }
+    .brand-item.coming-soon {
+      background: #fafafa;
+      color: #888;
+      cursor: default;
+    }
+    .badge {
+      background: #eee;
+      color: #666;
+      font-size: 0.75rem;
+      padding: 3px 8px;
+      border-radius: 12px;
+      font-weight: 600;
+    }
+    .empty {
+      color: #999;
+      font-style: italic;
+      padding: 12px 0;
+    }
+    @media (max-width: 700px) {
+      .brand-columns {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Jebelma</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="find-by-brand.html" class="active">Find by Brand</a>
+        <a href="mobile-services.html">Mobile Services</a>
+        <a href="quote.html">Request a Quote</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-right">
+        <div class="lang"><span class="active">EN</span> | <span>FI</span></div>
+        <button class="icon-btn">🛒 <span class="cart-count">0</span></button>
+        <button class="icon-btn">👤</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <h1>Find Keys by Car Brand</h1>
+    <p>Select your car brand to see available keys and parts</p>
+  </div>
+
+  <section class="section">
+    <div class="section-inner">
+      <div class="brand-search">
+        <input type="text" id="brand-search" placeholder="Search car brand...">
+      </div>
+
+      <div class="brand-columns">
+        <div class="brand-column">
+          <h3>Available now</h3>
+          <div id="available-brands" class="brand-list"></div>
+        </div>
+        <div class="brand-column">
+          <h3>Coming soon</h3>
+          <div id="coming-soon-brands" class="brand-list"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <a href="index.html" class="logo" style="color:white;display:inline-block;margin-bottom:16px;">Jebelma</a>
+        <p style="font-size:0.9rem;max-width:280px;">Car keys, remotes, transponders and professional mobile locksmith services across Finland.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html">Transponder Keys</a></li>
+          <li><a href="shop.html">Remote Keys</a></li>
+          <li><a href="shop.html">Key Blanks</a></li>
+          <li><a href="shop.html">Batteries</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="mobile-services.html">Mobile Locksmith</a></li>
+          <li><a href="quote.html">Request a Quote</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Jebelma. All rights reserved.</span>
+      <span>EN | FI</span>
+    </div>
+  </footer>
+
+  <script src="brands.js"></script>
+</body>
+</html>
