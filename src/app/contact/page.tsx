@@ -1,13 +1,33 @@
 "use client";
 
 import { useLanguage } from "@/context/LanguageContext";
+import { useState } from "react";
 
 export default function Contact() {
   const { t } = useLanguage();
+  const [status, setStatus] = useState("");
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    alert(t("thankYouMessage"));
+    const form = e.currentTarget;
+    const data = new FormData(form);
+
+    try {
+      const response = await fetch("https://formspree.io/f/xrpkdrqz", {
+        method: "POST",
+        body: data,
+        headers: { Accept: "application/json" },
+      });
+
+      if (response.ok) {
+        setStatus(t("thankYouMessage"));
+        form.reset();
+      } else {
+        setStatus("Error. Please try again.");
+      }
+    } catch {
+      setStatus("Error. Please try again.");
+    }
   };
 
   return (
@@ -36,12 +56,13 @@ export default function Contact() {
           </p>
         </div>
         <form onSubmit={handleSubmit} className="space-y-4">
-          <input required placeholder={t("namePlaceholder")} className="w-full border rounded-lg px-4 py-3" />
-          <input required type="email" placeholder={t("emailPlaceholder")} className="w-full border rounded-lg px-4 py-3" />
-          <textarea required placeholder={t("messagePlaceholder")} className="w-full border rounded-lg px-4 py-3 h-32" />
+          <input name="name" required placeholder={t("namePlaceholder")} className="w-full border rounded-lg px-4 py-3" />
+          <input name="email" required type="email" placeholder={t("emailPlaceholder")} className="w-full border rounded-lg px-4 py-3" />
+          <textarea name="message" required placeholder={t("messagePlaceholder")} className="w-full border rounded-lg px-4 py-3 h-32" />
           <button type="submit" className="w-full bg-red-600 hover:bg-red-700 text-white font-semibold py-3 rounded-lg">
             {t("sendMessage")}
           </button>
+          {status && <p className="text-green-600 text-center">{status}</p>}
         </form>
       </div>
     </div>
