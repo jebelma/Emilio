@@ -742,7 +742,9 @@ export const programmingPrices: ProgrammingPrice[] = [
   { brand: "Ford", model: "Galaxy", years: "Mk1 1995-2006", keyType: "Transponder Key", price: 110, image: "/products/AudiT.jpeg" },
   { brand: "Ford", model: "Galaxy", years: "Mk1 1995-2006", keyType: "Remote Key", price: 150, image: "/products/OK.jpeg" },
   { brand: "Ford", model: "Galaxy", years: "Mk2 2006-2015", keyType: "Transponder Key", price: 79, image: "/products/FordT.jpeg" },
-  { brand: "Ford", model: "Galaxy", years: "Mk2 2006-2015", keyType: "Remote Key", price: 180, image: "/products/FordR.jpeg" },
+  { brand: "Ford", model: "Galaxy", years: "Mk2 2006-2015", keyType: "Remote Key", price: 139, image: "/products/FordR.jpeg" },
+  { brand: "Ford", model: "Galaxy", years: "Mk2 2006-2015", keyType: "Remote Key type 2", price: 180, image: "/products/FordR.jpeg" },
+
   { brand: "Ford", model: "Galaxy", years: "Mk2 2006-2015", keyType: "Smart Key", price: 239, image: "/products/FordS.jpeg" },
   { brand: "Ford", model: "Galaxy", years: "Mk3 2015-", keyType: "Remote Key", price: 180, image: "/products/FordRR.jpeg" },
   { brand: "Ford", model: "Galaxy", years: "Mk3 2015-", keyType: "Smart Key", price: 239, image: "/products/FordSS.jpeg" },
@@ -764,7 +766,9 @@ export const programmingPrices: ProgrammingPrice[] = [
   { brand: "Ford", model: "Mondeo", years: "Mk2 2001-2007", keyType: "Remote Key", price: 139, image: "/products/FordR.jpeg" },
   { brand: "Ford", model: "Mondeo", years: "Mk2 2001-2007", keyType: "Smart Key", price: 239, image: "/products/FordS.jpeg" },
   { brand: "Ford", model: "Mondeo", years: "Mk3 2007-2014", keyType: "Transponder Key", price: 79, image: "/products/FordT.jpeg" },
-  { brand: "Ford", model: "Mondeo", years: "Mk3 2007-2014", keyType: "Remote Key", price: 180, image: "/products/FordR.jpeg" },
+  { brand: "Ford", model: "Mondeo", years: "Mk3 2007-2014", keyType: "Remote Key", price: 139, image: "/products/FordR.jpeg" },
+
+  { brand: "Ford", model: "Mondeo", years: "Mk3 2007-2014", keyType: "Remote Key type 2", price: 180, image: "/products/FordR.jpeg" },
   { brand: "Ford", model: "Mondeo", years: "Mk3 2007-2014", keyType: "Smart Key", price: 239, image: "/products/FordS.jpeg" },
   { brand: "Ford", model: "Mondeo", years: "Mk4 2014-2022", keyType: "Remote Key", price: 180, image: "/products/FordRR.jpeg" },
   { brand: "Ford", model: "Mondeo", years: "Mk4 2014-2022", keyType: "Smart Key", price: 239, image: "/products/FordSS.jpeg" },
@@ -776,8 +780,13 @@ export const programmingPrices: ProgrammingPrice[] = [
   { brand: "Ford", model: "Ranger", years: "P375/PX 2011-2022", keyType: "Smart Key", price: 269, image: "/products/FordSS.jpeg" },
   { brand: "Ford", model: "Ranger", years: "P703/RA 2022-", keyType: "Remote Key", price: 180, image: "/products/FordRR.jpeg" },
   { brand: "Ford", model: "Ranger", years: "P703/RA 2022-", keyType: "Smart Key", price: 269, image: "/products/FordSS.jpeg" },
-  { brand: "Ford", model: "S-Max", years: "Mk1 2006-2015", keyType: "Remote Key", price: 180, image: "/products/FordRR.jpeg" },
+
+  { brand: "Ford", model: "S-Max", years: "Mk1 2006-2015", keyType: "Transponder Key", price: 79, image: "/products/FordT.jpeg" },
+  { brand: "Ford", model: "S-Max", years: "Mk1 2006-2015", keyType: "Remote Key", price: 139, image: "/products/FordR.jpeg" },
+
+  { brand: "Ford", model: "S-Max", years: "Mk1 2006-2015", keyType: "Remote Key type 2", price: 180, image: "/products/FordR.jpeg" },
   { brand: "Ford", model: "S-Max", years: "Mk1 2006-2015", keyType: "Smart Key", price: 239, image: "/products/FordS.jpeg" },
+
   { brand: "Ford", model: "S-Max", years: "Mk2 2015-", keyType: "Remote Key", price: 180, image: "/products/FordRR.jpeg" },
   { brand: "Ford", model: "S-Max", years: "Mk2 2015-", keyType: "Smart Key", price: 239, image: "/products/FordSS.jpeg" },
   { brand: "Ford", model: "Transit", years: "Mk5 1995-2000", keyType: "Transponder Key", price: 79, image: "/products/FordT.jpeg" },
