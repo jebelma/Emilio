@@ -23,7 +23,7 @@ export default function Header() {
 
   return (
     <header className="bg-black text-white sticky top-0 z-50 border-b border-neutral-800">
-      <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 md:px-6 h-16 flex items-center justify-between">
         <Link href="/" className="text-2xl font-bold tracking-tight">
           Jebelma
         </Link>
@@ -45,36 +45,47 @@ export default function Header() {
           ))}
         </nav>
 
-        <div className="flex items-center gap-5 text-sm">
-          <div className="hidden sm:flex items-center gap-1 text-neutral-400">
+        {/* Desktop language + cart */}
+        <div className="hidden md:flex items-center gap-5 text-sm">
+          <div className="flex items-center gap-1 text-neutral-400">
+            <button onClick={() => setLang("en")} className={lang === "en" ? "text-white font-medium" : "hover:text-white"}>EN</button>
+            <span>|</span>
+            <button onClick={() => setLang("fi")} className={lang === "fi" ? "text-white font-medium" : "hover:text-white"}>FI</button>
+            <span>|</span>
+            <button onClick={() => setLang("sv")} className={lang === "sv" ? "text-white font-medium" : "hover:text-white"}>SV</button>
+          </div>
+          <button className="relative">
+            🛒
+            <span className="absolute -top-2 -right-2 bg-red-600 text-white text-xs w-4 h-4 rounded-full flex items-center justify-center">0</span>
+          </button>
+        </div>
+
+        {/* Mobile: language box + menu box */}
+        <div className="flex md:hidden items-center gap-2">
+          <div className="flex items-center border border-white rounded-lg overflow-hidden text-sm">
             <button
               onClick={() => setLang("en")}
-              className={lang === "en" ? "text-white font-medium" : "hover:text-white"}
+              className={`px-3 py-1.5 ${lang === "en" ? "bg-white text-black font-medium" : "text-white"}`}
             >
               EN
             </button>
-            <span>|</span>
             <button
               onClick={() => setLang("fi")}
-              className={lang === "fi" ? "text-white font-medium" : "hover:text-white"}
+              className={`px-3 py-1.5 border-l border-white ${lang === "fi" ? "bg-white text-black font-medium" : "text-white"}`}
             >
               FI
             </button>
-            <span>|</span>
             <button
               onClick={() => setLang("sv")}
-              className={lang === "sv" ? "text-white font-medium" : "hover:text-white"}
+              className={`px-3 py-1.5 border-l border-white ${lang === "sv" ? "bg-white text-black font-medium" : "text-white"}`}
             >
               SV
             </button>
           </div>
-          <button className="relative">
-            🛒
-            <span className="absolute -top-2 -right-2 bg-red-600 text-white text-xs w-4 h-4 rounded-full flex items-center justify-center">
-              0
-            </span>
-          </button>
-          <button className="md:hidden" onClick={() => setOpen(!open)}>
+          <button
+            onClick={() => setOpen(!open)}
+            className="w-10 h-10 border border-white rounded-lg flex items-center justify-center text-xl"
+          >
             ☰
           </button>
         </div>
@@ -88,20 +99,11 @@ export default function Header() {
                 key={item.href}
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className={`text-sm font-medium ${
-                  pathname === item.href ? "text-white" : "text-neutral-300"
-                }`}
+                className={`text-sm font-medium ${pathname === item.href ? "text-white" : "text-neutral-300"}`}
               >
                 {item.label}
               </Link>
             ))}
-            <div className="flex items-center gap-3 pt-2 border-t border-neutral-800 text-sm text-neutral-400">
-              <button onClick={() => setLang("en")} className={lang === "en" ? "text-white" : ""}>EN</button>
-              <span>|</span>
-              <button onClick={() => setLang("fi")} className={lang === "fi" ? "text-white" : ""}>FI</button>
-              <span>|</span>
-              <button onClick={() => setLang("sv")} className={lang === "sv" ? "text-white" : ""}>SV</button>
-            </div>
           </div>
         </nav>
       )}
