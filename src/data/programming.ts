@@ -41,7 +41,7 @@ export const programmingPrices: ProgrammingPrice[] = [
   { brand: "Toyota", model: "Auris", years: "E180 2012-2018", keyType: "Smart Key", price: 249, image: "/products/ToyS.jpeg" },
   { brand: "Toyota", model: "Yaris", years: "MK1 1998-2005", keyType: "Remote Key", price: 149, image: "/products/YarisR.jpeg" },
   { brand: "Toyota", model: "Yaris", years: "MK1 1998-2005", keyType: "Transponder Key", price: 79, image: "/products/ToyT.jpeg" },
-  { brand: "Toyota", model: "Yaris", years: "MK2 2005-2011", keyType: "Remote Key", price: 139, image: "/products/YarisR.jpg" },
+  { brand: "Toyota", model: "Yaris", years: "MK2 2005-2011", keyType: "Remote Key", price: 139, image: "/products/YarisR.jpeg" },
   { brand: "Toyota", model: "Yaris", years: "MK2 2005-2011", keyType: "Transponder Key", price: 79, image: "/products/ToyT.jpeg" },
 
   { brand: "Toyota", model: "Yaris", years: "MK3 2011-2019", keyType: "Remote Key", price: 169, image: "/products/YarisR.jpeg" },
