@@ -1289,7 +1289,7 @@ export const programmingPrices: ProgrammingPrice[] = [
   { brand: "Honda", model: "Jazz", years: "Mk3 2014-2020", keyType: "Remote Key (type 2)", price: 179, image: "/products/CivicRR.jpeg"},
   { brand: "Honda", model: "Jazz", years: "Mk3 2014-2020", keyType: "Smart Key", price: 269, image: "/products/HondaS.jpeg"},
   { brand: "Honda", model: "Jazz", years: "Mk4 2020-", keyType: "Smart Key", price: 269, image: "/products/HondaS.jpeg"},
-  { brand: "Honda", model: "Legend", years: "KA9 1995-2004", keyType: "Remote Key", price: 169, image: "/products/HondaT.jpeg"},
+  { brand: "Honda", model: "Legend", years: "KA9 1995-2004", keyType: "Transponder Key", price: 79, image: "/products/HondaT.jpeg"},
   { brand: "Honda", model: "Legend", years: "KB1 2004-2008", keyType: "Transponder Key", price: 79, image: "/products/HondaT.jpeg"},
   { brand: "Honda", model: "Legend", years: "KB1 2004-2008", keyType: "Remote Key", price: 139, image: "/products/CivicR.jpeg"},
   { brand: "Honda", model: "Legend", years: "KB2 2008-2012", keyType: "Transponder Key", price: 79, image: "/products/HondaT.jpeg"},
