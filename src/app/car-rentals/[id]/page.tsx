@@ -34,10 +34,44 @@ function VehicleContent() {
     );
   }
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    alert(t("bookingSent"));
-    // Later: send email or save to backend
+    const data = new FormData();
+    data.append("vehicle", `${vehicle?.year} ${vehicle?.make} ${vehicle?.model}`);
+    data.append("pickupDate", form.pickupDate);
+    data.append("returnDate", form.returnDate);
+    data.append("pickupLocation", form.pickupLocation);
+    data.append("returnLocation", form.returnLocation);
+    data.append("name", form.name);
+    data.append("phone", form.phone);
+    data.append("email", form.email);
+    data.append("message", form.message);
+
+    try {
+      const response = await fetch("https://formspree.io/f/xrpkdrqz", {
+        method: "POST",
+        body: data,
+        headers: { Accept: "application/json" },
+      });
+
+      if (response.ok) {
+        alert(t("bookingSent"));
+        setForm({
+          pickupDate: "",
+          returnDate: "",
+          pickupLocation: "",
+          returnLocation: "",
+          name: "",
+          phone: "",
+          email: "",
+          message: "",
+        });
+      } else {
+        alert("Error. Please try again.");
+      }
+    } catch {
+      alert("Error. Please try again.");
+    }
   };
 
   return (
