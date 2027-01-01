@@ -28,7 +28,7 @@ export default function Header() {
           Jebelma
         </Link>
 
-        <nav className="hidden md:flex items-center gap-7 text-sm font-medium">
+        <nav className="hidden lg:flex items-center gap-6 text-sm font-medium">
           {nav.map((item) => (
             <Link
               key={item.href}
@@ -46,7 +46,7 @@ export default function Header() {
         </nav>
 
         {/* Desktop language + cart */}
-        <div className="hidden md:flex items-center gap-5 text-sm">
+        <div className="hidden lg:flex items-center gap-4 text-sm">
           <div className="flex items-center gap-1 text-neutral-400">
             <button onClick={() => setLang("en")} className={lang === "en" ? "text-white font-medium" : "hover:text-white"}>EN</button>
             <span>|</span>
@@ -61,30 +61,30 @@ export default function Header() {
         </div>
 
         {/* Mobile: language box + menu box */}
-        <div className="flex md:hidden items-center gap-2">
+        <div className="flex lg:hidden items-center gap-2">
           <div className="flex items-center border border-white rounded-lg overflow-hidden text-sm">
             <button
               onClick={() => setLang("en")}
-              className={`px-3 py-1.5 ${lang === "en" ? "bg-white text-black font-medium" : "text-white"}`}
+              className={`px-2.5 py-1.5 ${lang === "en" ? "bg-white text-black font-medium" : "text-white"}`}
             >
               EN
             </button>
             <button
               onClick={() => setLang("fi")}
-              className={`px-3 py-1.5 border-l border-white ${lang === "fi" ? "bg-white text-black font-medium" : "text-white"}`}
+              className={`px-2.5 py-1.5 border-l border-white ${lang === "fi" ? "bg-white text-black font-medium" : "text-white"}`}
             >
               FI
             </button>
             <button
               onClick={() => setLang("sv")}
-              className={`px-3 py-1.5 border-l border-white ${lang === "sv" ? "bg-white text-black font-medium" : "text-white"}`}
+              className={`px-2.5 py-1.5 border-l border-white ${lang === "sv" ? "bg-white text-black font-medium" : "text-white"}`}
             >
               SV
             </button>
           </div>
           <button
             onClick={() => setOpen(!open)}
-            className="w-10 h-10 border border-white rounded-lg flex items-center justify-center text-xl"
+            className="w-9 h-9 border border-white rounded-lg flex items-center justify-center text-lg"
           >
             ☰
           </button>
@@ -92,7 +92,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <nav className="md:hidden bg-neutral-900 border-t border-neutral-800">
+        <nav className="lg:hidden bg-neutral-900 border-t border-neutral-800">
           <div className="px-6 py-4 flex flex-col gap-4">
             {nav.map((item) => (
               <Link
