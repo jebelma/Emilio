@@ -19,7 +19,7 @@ export type Vehicle = {
 
 export const vehicles: Vehicle[] = [
   {
-    id: "Chrysler Grand Voyager-2009",
+    id: "Chrysler-Grand-Voyager-2009",
     make: "Chrysler",
     model: "Grand Voyager",
     year: 2009,
